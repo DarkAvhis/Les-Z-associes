@@ -1,0 +1,12 @@
+# Workflow
+
+agent.md
+CLAUDE.md
+
+# Fichiers de configuration
+*.yml
+.vscode
+.github
+
+# environnement
+.env
