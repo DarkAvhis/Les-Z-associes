@@ -56,6 +56,7 @@ docs: mettre à jour le manuel d'installation
 
 - Le backlog est dans le projet **SAE5.01** (clé **KAN**). Les tâches sont réparties en deux sprints : **Sprint 1** (P1, indispensable) et **Sprint 2** (P2, complémentaire).
 - Prendre une story du sprint courant, la passer « En cours », créer la branche `feat/KAN-xx-…`, puis citer la clé dans les commits et la PR.
+- **Fermeture des tickets** : une story ne passe en **« Terminé »** qu'une fois sa **PR relue et mergée dans `develop`** (code testé, critères d'acceptation cochés, CI verte) — jamais au simple fait d'avoir écrit le code. Tant que ce n'est pas mergé, elle reste « En cours ».
 
 ## Règles du projet
 
